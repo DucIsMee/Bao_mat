@@ -33,7 +33,7 @@
 
 | Thành viên            | Vai trò     | Mã sinh viên| Công việc thực hiện                                                                                |
 | --------------------- | ----------- | ------------| ---------------------------------------------------------------------------------------------------|
-| Nguyễn Văn Minh | Nhóm trưởng | 23810310148 | Trang đặt bàn, nhập thông tin, thanh toán, xác nhận, lịch sử đặt bàn, deploy dự án, cấu hình route |
+| Nguyễn Văn Minhx | Nhóm trưởng | 23810310148 | Trang đặt bàn, nhập thông tin, thanh toán, xác nhận, lịch sử đặt bàn, deploy dự án, cấu hình route |
 | Bùi Minh Đức          | Thành viên  | 23810310110 | Trang đăng ký, đăng nhập, quên mật khẩu, trang chủ, hồ sơ                                          |
 | Đồng Việt Tiến        | Thành viên  | 23810310142 | Giao diện admin, kiểm thử hệ thống                                                                 |
 
@@ -53,7 +53,7 @@
 
 ## Quick Start 
 ```bash
-git clone https://github.com/NTTDat7525/Website_PHP.git
+git clone https://github.com/DucIsMee/Bao_mat.git
 cd website
 composer install
 npm install
@@ -66,9 +66,9 @@ php artisan serve
 ```
 ---
 
-## Công nghệ sử dụng
+<!-- ## Công nghệ sử dụng -->
 
-| Thành phần            | Công nghệ                         | Phiên bản |
+<!-- | Thành phần            | Công nghệ                         | Phiên bản |
 | --------------------- | --------------------------------- | --------- |
 | **Framework Backend** | Laravel                           | 13.x      |
 | **Ngôn ngữ**          | PHP                               | >= 8.3    |
@@ -81,7 +81,7 @@ php artisan serve
 | **Email**             | Laravel Mail (SMTP)               | Laravel   |
 | **Export Excel**      | Maatwebsite Excel                 | ^3.1      |
 | **Thanh toán**        | SePay Webhook + VietQR            | API       |
-| **Dev Tools**         | Laravel Pail, Laravel Pint, PHPUnit | Laravel |
+| **Dev Tools**         | Laravel Pail, Laravel Pint, PHPUnit | Laravel | -->
 
 ---
 
